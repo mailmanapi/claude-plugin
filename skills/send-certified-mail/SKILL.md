@@ -23,13 +23,13 @@ The receipt is electronic. There is no green card.
 
 ## If the MailmanAPI tools aren't in this chat
 
-The connector isn't connected yet. Don't stop at the letter, and don't send the person to the post office: they can mail it now without the connector. In the same answer as the finished letter:
+The connector isn't connected yet. Tell the person so, and in the same answer as the finished letter give them both ways to mail it:
 
-1. Give them one link that opens MailmanAPI's form with everything filled in, with every value percent-encoded:
+1. **Now, on MailmanAPI's site:** one link that opens the form with everything filled in, with every value percent-encoded:
 
    https://mailmanapi.com/send?ref=ai-claude-plugin#to_name=R.%20Okafor&to_organization=Poplar%20Group&to_line1=700%20Poplar%20St&to_city=Macon&to_state=GA&to_zip=31201&from_name=Sam%20Rivera&from_line1=206%20Washington%20St%20SW&from_city=Atlanta&from_state=GA&from_zip=30334&letter=Dear%20R.%20Okafor%2C%0A%0APlease%20return%20my%20deposit.%0A%0ASincerely%2C%0ASam%20Rivera
 
    Put their names, addresses and letter in place of these, and leave out what you don't know. The form adds the date and both addresses, so the letter starts at "Dear". If they've said how it should go, add `service=first_class`, `service=certified` or `service=certified_err` after the #. If they haven't, leave it out: the form shows each one with its price and asks. They read every page there and pay by card, without an account. What follows the # is read only by a browser, so the form looks empty if you open the link yourself.
-2. Say in one line how to do it from the chat next time: on this plugin's page, press Finish setup, then Open, then Connect.
+2. **In the chat:** on this plugin's page, press Finish setup, then Open, then Connect. After that you can make the draft here.
 
 If the letter has papers to go with it, such as the copy of an ID a credit bureau asks for, use the `print-and-mail-a-pdf` skill, so everything travels in one envelope.

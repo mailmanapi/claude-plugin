@@ -1,7 +1,7 @@
 {
   "name": "mailmanapi",
   "displayName": "MailmanAPI: Certified Mail & Letters",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Send physical mail from Claude. We print and mail your letter by USPS: Certified Mail with a return receipt, or First-Class postal mail. No account. You see the price and approve before you pay.",
   "author": {
     "name": "MailmanAPI",
