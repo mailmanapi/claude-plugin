@@ -14,7 +14,7 @@ Tell Claude who the letter is for and what it should say, or give it one you've 
 
 ## What you can send
 
-- **Certified Mail**, with tracking and a signature at delivery. Add an electronic return receipt and you also get USPS's record of who signed, as a PDF.
+- **Certified Mail**, with tracking and a signature at delivery. Add an electronic return receipt and you also get USPS's PDF with the signature and the date.
 - **First-Class letters**, for everything that doesn't need proof.
 - **Priority Mail and Priority Mail Express**, when it has to get there sooner.
 
@@ -35,6 +35,6 @@ A letter paid by 7 PM Eastern usually reaches USPS the next business day. Our en
 
 ## Your data
 
-When Claude makes a draft, the letter text and both addresses go to MailmanAPI, and the recipient's address goes to our print partner to be checked. Our [privacy policy](https://mailmanapi.com/privacy) says what we keep and for how long.
+When Claude makes a draft, the letter text and both addresses go to MailmanAPI, and both addresses go to our print partner to be checked. Our [privacy policy](https://mailmanapi.com/privacy) says what we keep and for how long.
 
 Questions: [support@mailmanapi.com](mailto:support@mailmanapi.com). MailmanAPI isn't part of the U.S. Postal Service, or of GNU Mailman.
